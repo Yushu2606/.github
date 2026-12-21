@@ -3,7 +3,7 @@
 <table align="right">
   <tr>
     <td align="right">
-      <img src="assets/chloe.png" width="220" alt="illustration"><br>
+      <img src="profile/assets/chloe.png" width="220" alt="illustration"><br>
       <sub>立绘：诺文 Art by Novon</sub>
     </td>
   </tr>
@@ -40,59 +40,59 @@
 
 #### 伙伴 Buddy
 
-<code><img width="20" src="assets/clawd.png" alt="clawd" /></code> Claude Code with 🦀♥ Clawd
+<code><img width="20" src="profile/assets/clawd.png" alt="clawd" /></code> Claude Code with 🦀♥ Clawd
 
 #### 语言 Programming Language
 
-<code><img width="20" src="assets/csharp.png" alt="csharp" /></code> C#
-<code><img width="20" src="assets/python.png" alt="python" /></code> Python
-<code><img width="20" src="assets/javascript.png" alt="javascript" /></code> JavaScript
+<code><img width="20" src="profile/assets/csharp.png" alt="csharp" /></code> C#
+<code><img width="20" src="profile/assets/python.png" alt="python" /></code> Python
+<code><img width="20" src="profile/assets/javascript.png" alt="javascript" /></code> JavaScript
 
 #### 框架 Framework
 
-<code><img width="20" src="assets/aspnet.png" alt="aspnet" /></code> ASP.NET Core
+<code><img width="20" src="profile/assets/aspnet.png" alt="aspnet" /></code> ASP.NET Core
 
 #### 基础设施 Infrastructure
 
-<code><img width="20" src="assets/podman.png" alt="podman" /></code> Podman & Docker
-<code><img width="20" src="assets/postgresql.png" alt="postgresql" /></code> PostgreSQL
+<code><img width="20" src="profile/assets/podman.png" alt="podman" /></code> Podman & Docker
+<code><img width="20" src="profile/assets/postgresql.png" alt="postgresql" /></code> PostgreSQL
 
 #### 工具 Tools
 
-<code><img width="20" src="assets/bash.png" alt="bash" /></code> Bash
-<code><img width="20" src="assets/zed.png" alt="zed" /></code> Zed
-<code><img width="20" src="assets/visual-studio.png" alt="vs" /></code> Visual Studio
-<code><img width="20" src="assets/rider.png" alt="rider" /></code> Rider
-<code><img width="20" src="assets/dnspy.png" alt="dnspy" /></code> dnSpy & ILSpy
-<code><img width="20" src="assets/git.png" alt="git" /></code> Git
+<code><img width="20" src="profile/assets/bash.png" alt="bash" /></code> Bash
+<code><img width="20" src="profile/assets/zed.png" alt="zed" /></code> Zed
+<code><img width="20" src="profile/assets/visual-studio.png" alt="vs" /></code> Visual Studio
+<code><img width="20" src="profile/assets/rider.png" alt="rider" /></code> Rider
+<code><img width="20" src="profile/assets/dnspy.png" alt="dnspy" /></code> dnSpy & ILSpy
+<code><img width="20" src="profile/assets/git.png" alt="git" /></code> Git
 
 ---
 
 ### 📚 学习中 & 感兴趣 Learning & Interested
 
-<code><img width="20" src="assets/stride.png" alt="stride" /></code> Stride
-<code><img width="20" src="assets/avalonia.png" alt="avalonia" /></code> Avalonia
+<code><img width="20" src="profile/assets/stride.png" alt="stride" /></code> Stride
+<code><img width="20" src="profile/assets/avalonia.png" alt="avalonia" /></code> Avalonia
 
-<code><img width="20" src="assets/nu.png" alt="nu" /></code> Nushell
-<code><img width="20" src="assets/jj.png" alt="jj" /></code> Jujutsu
+<code><img width="20" src="profile/assets/nu.png" alt="nu" /></code> Nushell
+<code><img width="20" src="profile/assets/jj.png" alt="jj" /></code> Jujutsu
 
-<code><img width="20" src="assets/typescript.png" alt="typescript" /></code> TypeScript
-<code><img width="20" src="assets/svelte.png" alt="svelte" /></code> Svelte / SvelteKit
-<code><img width="20" src="assets/astro.png" alt="astro" /></code> Astro
-<code><img width="20" src="assets/shadcn.png" alt="shadcn" /></code> shadcn/ui
+<code><img width="20" src="profile/assets/typescript.png" alt="typescript" /></code> TypeScript
+<code><img width="20" src="profile/assets/svelte.png" alt="svelte" /></code> Svelte / SvelteKit
+<code><img width="20" src="profile/assets/astro.png" alt="astro" /></code> Astro
+<code><img width="20" src="profile/assets/shadcn.png" alt="shadcn" /></code> shadcn/ui
 
-<code><img width="20" src="assets/aspire.png" alt="aspire" /></code> Aspire
-<code><img width="20" src="assets/dapr.png" alt="dapr" /></code> Dapr
-<code><img width="20" src="assets/lavinmq.png" alt="lavinmq" /></code> LavinMQ & RabbitMQ
-<code><img width="20" src="assets/garnet.png" alt="garnet" /></code> Garnet & Redis
+<code><img width="20" src="profile/assets/aspire.png" alt="aspire" /></code> Aspire
+<code><img width="20" src="profile/assets/dapr.png" alt="dapr" /></code> Dapr
+<code><img width="20" src="profile/assets/lavinmq.png" alt="lavinmq" /></code> LavinMQ & RabbitMQ
+<code><img width="20" src="profile/assets/garnet.png" alt="garnet" /></code> Garnet & Redis
 
-<code><img width="20" src="assets/huggingface.png" alt="huggingface" /></code> Transformers
-<code><img width="20" src="assets/pytorch.png" alt="pytorch" /></code> PyTorch
-<code><img width="20" src="assets/mlnet.png" alt="mlnet" /></code> ML.NET
-<code><img width="20" src="assets/coreml.png" alt="coreml" /></code> CoreML / MLX
+<code><img width="20" src="profile/assets/huggingface.png" alt="huggingface" /></code> Transformers
+<code><img width="20" src="profile/assets/pytorch.png" alt="pytorch" /></code> PyTorch
+<code><img width="20" src="profile/assets/mlnet.png" alt="mlnet" /></code> ML.NET
+<code><img width="20" src="profile/assets/coreml.png" alt="coreml" /></code> CoreML / MLX
 
-<code><img width="20" src="assets/ladyida.png" alt="ids" /></code> IDA
-<code><img width="20" src="assets/x64dbg.png" alt="x64dbg" /></code> x64dbg
+<code><img width="20" src="profile/assets/ladyida.png" alt="ids" /></code> IDA
+<code><img width="20" src="profile/assets/x64dbg.png" alt="x64dbg" /></code> x64dbg
 
 ---
 
